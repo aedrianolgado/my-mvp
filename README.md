@@ -48,7 +48,8 @@ Project rules (`CLAUDE.md`), fictional test data and 10 eval cases (`evals.md`) 
 
 `ruribot/` holds the RuriBot agri-loan gap-list prototype, copied from
 [alessandrocruz5/amihan-inclusive-payments](https://github.com/alessandrocruz5/amihan-inclusive-payments)
-(`ruri-bot/prototype`). It is deployed on Vercel as a FastAPI app with **Root Directory** `ruribot`.
+(`ruri-bot/prototype` at commit `f007dbd`), together with the problem
+write-up and requirements (`ruribot/PROBLEM.md`) and the design-session transcript (`ruribot/chat.md`). It is deployed on Vercel as a FastAPI app with **Root Directory** `ruribot`.
 
 - Runs with `DEMO_OFFLINE=1` (synthetic sample set only, no model calls, no API key).
 - For live mode, add `ANTHROPIC_API_KEY` in the Vercel project settings and redeploy.
