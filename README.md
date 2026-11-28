@@ -43,3 +43,14 @@ These come from the panel feedback on our first presentation:
 ## Related
 
 Project rules (`CLAUDE.md`), fictional test data and 10 eval cases (`evals.md`) are in the [AmihanFDE](https://github.com/aedrianolgado/AmihanFDE) repository. All test data there is fictional, including the sample CDD manual.
+
+## Deployed prototype: RuriBot (`ruribot/`)
+
+`ruribot/` holds the RuriBot agri-loan gap-list prototype, copied from
+[alessandrocruz5/amihan-inclusive-payments](https://github.com/alessandrocruz5/amihan-inclusive-payments)
+(`ruri-bot/prototype`). It is deployed on Vercel as a FastAPI app with **Root Directory** `ruribot`.
+
+- Runs with `DEMO_OFFLINE=1` (synthetic sample set only, no model calls, no API key).
+- For live mode, add `ANTHROPIC_API_KEY` in the Vercel project settings and redeploy.
+- Sample dates are relative to when `generate_samples.py` was last run. Re-run it every few months
+  (`cd ruribot && python generate_samples.py`) so the "recent" barangay clearance stays within 6 months.
